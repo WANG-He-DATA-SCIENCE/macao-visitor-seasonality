@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wang He | Macao visitor flows</title>
+<style>*{box-sizing:border-box}body{max-width:850px;margin:auto;padding:6vh 5vw;color:#182f38;background:#faf9f5;font:17px/1.6 system-ui,sans-serif}h1,h2{font-family:Georgia,serif;line-height:1.16}h1{font-size:clamp(38px,7vw,67px);margin:.4em 0}h2{margin-top:1.6em}a{color:#12665e}figure{margin:1.5em 0}img{width:100%;display:block}figcaption,footer{font-size:.9em}header,footer{border-bottom:1px solid #a6b9b2;padding:1em 0}footer{border-top:1px solid #a6b9b2;border-bottom:0}</style>
+<header>Wang He · Data Science Portfolio</header><main>
+<h1>When did visitors return to Macao?</h1>
+<p>I study how to make comparisons in data understandable and reproducible. In the University of Macau CISC7204 semester project, I coordinated Team 02, chaired the meeting that brought the annual and monthly analyses together, and tracked milestones and risks. This personal exhibit revisits the monthly evidence.</p>
+<p><strong>Skills</strong> · Time-series analysis, Python, data validation, visual interpretation and project coordination.</p>
+<h2>Above the 2019 total, but uneven by month</h2>
+<p>From January through July 2026, Macao recorded <strong>24,486,664 visitor entries</strong>, against 23,814,866 over the same months of 2019. That is an increase of 2.82%. June reached only 90.48% of its June 2019 level, while July reached 100.34%. Matching calendar months keeps a summer peak from being mistaken for recovery.</p>
+<figure><img src="arrivals.svg" alt="Monthly entries rise before 2020, fall sharply in 2020 and recover unevenly after 2022."><figcaption>Monthly border entries, January 2008 to July 2026. April 2020 recorded 11,041 entries, just 0.32% of April 2019.</figcaption></figure>
+<h2>How much does the calendar matter?</h2>
+<p>A centered twelve-month moving average estimates the trend. Averaging the remaining variation by calendar month gives an additive seasonal profile. Comparing two estimation windows tests whether the disruption changes which months stand out.</p>
+<figure><img src="seasonal.svg" alt="June has the lowest seasonal effect and August the highest in both estimates."><figcaption>Green shows the 2008–2019 baseline. Orange includes all 223 months. In the baseline, August averaged about 301,000 entries above trend and June about 238,000 below it.</figcaption></figure>
+<p><strong>Limitation.</strong> Border entries can include repeat visits. A return to the 2019 arrival count says little about spending or visitor welfare. The 2026 series ends in July, and the centered trend loses six months at each endpoint.</p>
+<p><strong>Status</strong> · Monthly analysis complete for the frozen study window. The original team project also examined annual GDP and tourism concentration.</p>
+</main><footer><a href="https://github.com/WANG-He-DATA-SCIENCE/macao-visitor-seasonality">Project code and reproduction instructions</a> · <a href="https://data.gov.mo/Detail?id=3546225a-2a34-4645-b01e-6752aed03993">DSEC data source</a></footer></html>
